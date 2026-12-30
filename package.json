@@ -1,0 +1,16 @@
+{
+  "name": "mini-tower",
+  "version": "1.0.0",
+  "description": "A pixel-art tower for a small screen. Every room shows something that runs on your computer.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20.12" },
+  "scripts": {
+    "start": "node server.js",
+    "demo": "node server.js --demo",
+    "new": "node tools/new-tenant.js",
+    "picture": "node tools/picture.js",
+    "test": "node --test tools/test.js"
+  }
+}

@@ -1,0 +1,10 @@
+{
+    "temp": "number",
+    "code": "number",
+    "snow?": "number",
+    "wind?": "number",
+    "windUnit?": "text",
+    "sunrise?": "text",
+    "sunset?": "text",
+    "inside?": "number"
+}

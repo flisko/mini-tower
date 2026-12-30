@@ -1,0 +1,5 @@
+{
+    "stars": "number",
+    "repo?": "text",
+    "today?": "number"
+}

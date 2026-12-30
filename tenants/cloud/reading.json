@@ -1,0 +1,7 @@
+{
+    "up": "boolean",
+    "requests?": "number",
+    "links?": "number",
+    "since?": "time",
+    "gone?": "time"
+}

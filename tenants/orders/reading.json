@@ -1,0 +1,18 @@
+{
+    "open": [
+        {
+            "no": "text",
+            "paid": "time",
+            "done?": "number",
+            "total?": "number",
+            "cents?": "number",
+            "country?": "text",
+            "name?": "text",
+            "facts?": ["text"],
+            "hex?": "text",
+            "express?": "boolean",
+            "heavy?": "boolean"
+        }
+    ],
+    "hours?": "number"
+}

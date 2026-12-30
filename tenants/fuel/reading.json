@@ -1,0 +1,5 @@
+{
+    "used": "share",
+    "resets": "time",
+    "days?": "number"
+}

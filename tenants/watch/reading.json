@@ -1,0 +1,20 @@
+{
+    "sites": [
+        {
+            "name": "text",
+            "ok?": "boolean",
+            "misses?": "number",
+            "since?": "time"
+        }
+    ],
+    "services": [
+        {
+            "name": "text",
+            "ok?": "boolean",
+            "misses?": "number",
+            "since?": "time"
+        }
+    ],
+    "missed?": "number",
+    "since?": "time"
+}

@@ -1,0 +1,11 @@
+{
+    "repos": [
+        {
+            "name": "text",
+            "state": "text",
+            "at?": "time",
+            "id?": "text",
+            "sha?": "text"
+        }
+    ]
+}

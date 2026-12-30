@@ -1,0 +1,5 @@
+{
+    "waiting": "number",
+    "oldest?": "time",
+    "drafts?": "number"
+}

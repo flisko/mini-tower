@@ -1,0 +1,14 @@
+{
+  "name": "Mini Tower",
+  "demo": true,
+  "floors": [
+    ["sales", "disco"],
+    [["stars", "visitors"], "agents"],
+    [["inbox", "orders"], ["watch", "deploy"]],
+    ["printers", ["fuel", "disk"]]
+  ],
+  "outside": ["todo", "engines", "tank", "metro", "weather", "cloud", "lighthouse", "van"],
+  "shows": ["done", "failed", "live", "order", "shipped", "star"],
+  "names": { "lighthouse": "Game server" },
+  "money": { "currency": "USD", "locale": "en-US" }
+}

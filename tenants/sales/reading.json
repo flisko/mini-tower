@@ -1,0 +1,10 @@
+{
+    "months": [
+        {
+            "m": "text",
+            "cents": "number",
+            "n?": "number"
+        }
+    ],
+    "days": ["number"]
+}

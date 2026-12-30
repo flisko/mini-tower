@@ -1,0 +1,13 @@
+{
+    "printers": [
+        {
+            "id": "text",
+            "state": "text",
+            "percent?": "number",
+            "left?": "number",
+            "job?": "text",
+            "fault?": "boolean"
+        }
+    ],
+    "waiting?": "number"
+}

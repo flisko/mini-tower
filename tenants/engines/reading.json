@@ -1,0 +1,7 @@
+{
+    "cores": ["share"],
+    "total": "share",
+    "uptime": "number",
+    "load?": "number",
+    "temp?": "number"
+}

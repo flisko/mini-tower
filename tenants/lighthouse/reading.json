@@ -1,0 +1,6 @@
+{
+    "up": "boolean",
+    "since?": "time",
+    "gone?": "time",
+    "players?": "number"
+}

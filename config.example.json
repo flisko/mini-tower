@@ -1,0 +1,21 @@
+{
+  "name": "Mini Tower",
+  "floors": [
+    ["sales", "disco"],
+    [["stars", "visitors"], "agents"],
+    [["inbox", "orders"], ["watch", "deploy"]],
+    ["printers", ["fuel", "disk"]]
+  ],
+  "outside": ["todo", "engines", "tank", "metro", "weather", "cloud", "lighthouse", "van"],
+  "quiet": [],
+  "money": { "currency": "USD", "locale": "en-US" },
+  "day": { "from": 8, "to": 22 },
+  "volume": { "day": 40, "night": 10 },
+  "tenants": {
+    "stars": { "repo": "" },
+    "watch": { "sites": {}, "services": {} },
+    "deploy": { "repos": [] },
+    "weather": {},
+    "lighthouse": {}
+  }
+}

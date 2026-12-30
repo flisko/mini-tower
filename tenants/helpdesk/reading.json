@@ -1,0 +1,6 @@
+{
+    "busy?": "boolean",
+    "pages?": "number",
+    "since?": "time",
+    "gone?": "time"
+}
